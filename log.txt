@@ -1,0 +1,62 @@
+2026-07-14 23:13:30,847 - INFO - 	 Logging has been set up successfully.
+2026-07-14 23:13:36,007 - INFO - 	 Spreadsheet scenario successfully imported.
+2026-07-14 23:13:36,007 - INFO - 	 Start import weather data
+2026-07-14 23:16:08,173 - INFO - 	 VARIABLE COST FACTOR
+2026-07-14 23:16:08,173 - INFO - 	 4.0
+2026-07-14 23:16:11,782 - INFO - Date time index successfully defined:
+ start date:          2011-12-31 23:00:00+00:00,
+ end date:            2012-04-01 03:00:00+00:00,
+ temporal resolution: h
+2026-07-14 23:16:11,782 - INFO - 	 Bus created: KuWe_electricity_bus
+2026-07-14 23:16:11,782 - INFO - 	 Bus created: KuWe_pv_bus
+2026-07-14 23:16:11,782 - INFO - 	 Bus created: ZSpa_gas_bus
+2026-07-14 23:16:11,782 - INFO - 	 Bus created: ZSpa_electricity_bus
+2026-07-14 23:16:11,782 - INFO - 	 Bus created: ZSpa_pv_bus
+2026-07-14 23:16:11,782 - INFO - 	 Bus created: ZSpa_heat_bus
+2026-07-14 23:16:11,782 - INFO - 	 Bus created: Klaer_gas_bus
+2026-07-14 23:16:11,783 - INFO - 	 Bus created: Klaer_electricity_bus
+2026-07-14 23:16:11,783 - INFO - 	 Bus created: Klaer_heat_bus
+2026-07-14 23:16:11,783 - INFO - 	 Bus created: EC_electricity_bus
+2026-07-14 23:16:11,783 - INFO - 	 Bus created: EC_hp_electricity_bus
+2026-07-14 23:16:11,783 - INFO - 	 Bus created: EC_heat_bus
+2026-07-14 23:16:11,783 - INFO - 	 Bus created: EC_local_electricity_bus
+2026-07-14 23:16:11,783 - INFO - 	 Bus created: KuWe_heat_bus
+2026-07-14 23:16:11,783 - INFO - 	 Bus created: KuWe_gas_bus
+2026-07-14 23:16:11,789 - INFO - 	 Link created: KuWe_pv_to_KuWe_electricity_link
+2026-07-14 23:16:11,789 - INFO - 	 Link created: ZSpa_pv_to_ZSpa_electricity_link
+2026-07-14 23:16:11,790 - INFO - 	 Link created: EC_local_to_EC_electricity_link
+2026-07-14 23:16:11,790 - INFO - 	 Link created: EC_local_to_KuWe_electricity_link
+2026-07-14 23:16:11,790 - INFO - 	 Link created: EC_local_to_ZSpa_electricity_link
+2026-07-14 23:16:11,791 - INFO - 	 Link created: EC_local_to_Klaer_electricity_link
+2026-07-14 23:16:11,791 - INFO - 	 Link created: KuWe_pv_to_EC_local_link
+2026-07-14 23:16:11,791 - INFO - 	 Link created: Zspa_pv_to_EC_local_link
+2026-07-14 23:16:11,792 - INFO - 	 Link created: EC_electricity_bus_to_EC_local_link
+2026-07-14 23:16:11,793 - INFO - 	 Storage created: EC_battery_storage
+2026-07-14 23:16:11,794 - INFO - 	 Transformer created: ZSpa_gasheating_transformer
+2026-07-14 23:16:11,794 - INFO - 	 Storage created: EC_thermal_storage
+2026-07-14 23:16:11,795 - INFO - 	 Transformer created: ZSpa_heatexchanger_transformer
+2026-07-14 23:16:11,795 - INFO - 	 Transformer created: Klaer_gasheating_transformer
+2026-07-14 23:16:11,795 - INFO - 	 Transformer created: Klaer_heatexchanger_transformer
+2026-07-14 23:16:11,796 - INFO - 	 Bus created: EC_hp_transformer_low_temp_bus
+2026-07-14 23:16:11,796 - INFO - 	 Heat Source created: EC_hp_transformer_low_temp_source
+2026-07-14 23:16:11,799 - INFO - 	 EC_hp_transformer, Average Coefficient of Performance (COP): 2.52
+2026-07-14 23:16:11,801 - INFO - 	 Transformer created: EC_hp_transformer
+2026-07-14 23:16:11,801 - INFO - 	 Transformer created: KuWe_gasheating_transformer
+2026-07-14 23:16:11,801 - INFO - 	 Transformer created: KuWe_heatexchanger_transformer
+2026-07-14 23:16:11,808 - INFO - 	 Sink created: KuWe_electricity_sink
+2026-07-14 23:16:11,811 - INFO - 	 Sink created: KuWe_heat_sink
+2026-07-14 23:16:11,813 - INFO - 	 Sink created: ZSpa_electricity_sink
+2026-07-14 23:16:11,816 - INFO - 	 Sink created: ZSpa_heat_sink
+2026-07-14 23:16:11,820 - INFO - 	 Sink created: Klaer_electricity_sink
+2026-07-14 23:16:11,822 - INFO - 	 Sink created: Klaer_heat_sink
+2026-07-14 23:16:11,934 - INFO - 	 Source created: KuWe_photovoltaic_electricity_source
+2026-07-14 23:16:12,033 - INFO - 	 Source created: ZSpa_photovoltaic_electricity_source
+2026-07-14 23:16:12,125 - INFO - 	 ********************************************************
+2026-07-14 23:16:12,125 - INFO - 	 Create Energy System...
+2026-07-14 23:16:15,246 - INFO - 	 ********************************************************
+2026-07-14 23:16:15,246 - INFO - 	 Starting Optimization with cbc-Solver
+2026-07-14 23:17:04,188 - INFO - Optimization successful...
+2026-07-14 23:17:04,289 - INFO - 	 Memory Usage during processing: 736.9609375
+2026-07-14 23:17:05,982 - INFO -    Successfully prepared results...
+2026-07-14 23:17:05,983 - INFO - 	 --------------------------------------------------------
+2026-07-14 23:17:05,983 - INFO - 	 Modelling and optimization successfully completed!

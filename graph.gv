@@ -1,0 +1,382 @@
+digraph {
+	subgraph cluster_1 {
+		color=black
+		label=Legends
+		Bus [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+		Sink [fixedsize=shape fontsize=10 height=0.7 shape=invtrapezium style="" width=1.1]
+		Source [fixedsize=shape fontsize=10 height=0.7 shape=trapezium style="" width=1.1]
+		"Transform-
+er" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+		Storage [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style=dashed width=1.1]
+	}
+	"KuWe_elec-
+tricity_bus" [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+	"KuWe_pv_b-
+us" [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+	"ZSpa_gas_-
+bus" [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+	"ZSpa_gas_-
+bus_shorta-
+ge" [fixedsize=shape fontsize=10 height=0.7 shape=trapezium style="" width=1.1]
+	"ZSpa_elec-
+tricity_bus" [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+	"ZSpa_pv_b-
+us" [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+	"ZSpa_heat-
+_bus" [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+	"Klaer_gas-
+_bus" [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+	"Klaer_gas-
+_bus_short-
+age" [fixedsize=shape fontsize=10 height=0.7 shape=trapezium style="" width=1.1]
+	"Klaer_ele-
+ctricity_b-
+us" [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+	"Klaer_hea-
+t_bus" [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+	"EC_electr-
+icity_bus" [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+	"EC_electr-
+icity_bus_-
+excess" [fixedsize=shape fontsize=10 height=0.7 shape=invtrapezium style="" width=1.1]
+	"EC_electr-
+icity_bus_-
+shortage" [fixedsize=shape fontsize=10 height=0.7 shape=trapezium style="" width=1.1]
+	"EC_hp_ele-
+ctricity_b-
+us" [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+	"EC_hp_ele-
+ctricity_b-
+us_shortage" [fixedsize=shape fontsize=10 height=0.7 shape=trapezium style="" width=1.1]
+	"EC_heat_b-
+us" [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+	"EC_local_-
+electricit-
+y_bus" [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+	"KuWe_heat-
+_bus" [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+	"KuWe_gas_-
+bus" [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+	"KuWe_gas_-
+bus_shorta-
+ge" [fixedsize=shape fontsize=10 height=0.7 shape=trapezium style="" width=1.1]
+	"KuWe_pv_t-
+o_KuWe_ele-
+ctricity_l-
+ink" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+	"ZSpa_pv_t-
+o_ZSpa_ele-
+ctricity_l-
+ink" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+	"EC_local_-
+to_EC_elec-
+tricity_li-
+nk" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+	"EC_local_-
+to_KuWe_el-
+ectricity_-
+link" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+	"EC_local_-
+to_ZSpa_el-
+ectricity_-
+link" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+	"EC_local_-
+to_Klaer_e-
+lectricity-
+_link" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+	"KuWe_pv_t-
+o_EC_local-
+_link" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+	"Zspa_pv_t-
+o_EC_local-
+_link" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+	"EC_electr-
+icity_bus_-
+to_EC_loca-
+l_link" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+	"EC_batter-
+y_storage" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style=dashed width=1.1]
+	"EC_therma-
+l_storage" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style=dashed width=1.1]
+	"ZSpa_gash-
+eating_tra-
+nsformer" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+	"ZSpa_heat-
+exchanger_-
+transformer" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+	"Klaer_gas-
+heating_tr-
+ansformer" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+	"Klaer_hea-
+texchanger-
+_transform-
+er" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+	"EC_hp_tra-
+nsformer_l-
+ow_temp_bus" [fixedsize=shape fontsize=10 height=0.7 shape=ellipse style="" width=1.1]
+	"EC_hp_tra-
+nsformer_l-
+ow_temp_wa-
+ter_source" [fixedsize=shape fontsize=10 height=0.7 shape=trapezium style="" width=1.1]
+	"EC_hp_tra-
+nsformer" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+	"KuWe_gash-
+eating_tra-
+nsformer" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+	"KuWe_heat-
+exchanger_-
+transformer" [fixedsize=shape fontsize=10 height=0.7 shape=rectangle style="" width=1.1]
+	"KuWe_elec-
+tricity_si-
+nk" [fixedsize=shape fontsize=10 height=0.7 shape=invtrapezium style="" width=1.1]
+	"KuWe_heat-
+_sink" [fixedsize=shape fontsize=10 height=0.7 shape=invtrapezium style="" width=1.1]
+	"ZSpa_elec-
+tricity_si-
+nk" [fixedsize=shape fontsize=10 height=0.7 shape=invtrapezium style="" width=1.1]
+	"ZSpa_heat-
+_sink" [fixedsize=shape fontsize=10 height=0.7 shape=invtrapezium style="" width=1.1]
+	"Klaer_ele-
+ctricity_s-
+ink" [fixedsize=shape fontsize=10 height=0.7 shape=invtrapezium style="" width=1.1]
+	"Klaer_hea-
+t_sink" [fixedsize=shape fontsize=10 height=0.7 shape=invtrapezium style="" width=1.1]
+	"KuWe_phot-
+ovoltaic_e-
+lectricity-
+_source" [fixedsize=shape fontsize=10 height=0.7 shape=trapezium style="" width=1.1]
+	"ZSpa_phot-
+ovoltaic_e-
+lectricity-
+_source" [fixedsize=shape fontsize=10 height=0.7 shape=trapezium style="" width=1.1]
+	"KuWe_pv_t-
+o_KuWe_ele-
+ctricity_l-
+ink" -> "KuWe_elec-
+tricity_bus"
+	"EC_local_-
+to_KuWe_el-
+ectricity_-
+link" -> "KuWe_elec-
+tricity_bus"
+	"KuWe_elec-
+tricity_bus" -> "KuWe_elec-
+tricity_si-
+nk"
+	"KuWe_phot-
+ovoltaic_e-
+lectricity-
+_source" -> "KuWe_pv_b-
+us"
+	"KuWe_pv_b-
+us" -> "KuWe_pv_t-
+o_KuWe_ele-
+ctricity_l-
+ink"
+	"KuWe_pv_b-
+us" -> "KuWe_pv_t-
+o_EC_local-
+_link"
+	"ZSpa_gas_-
+bus_shorta-
+ge" -> "ZSpa_gas_-
+bus"
+	"ZSpa_gas_-
+bus" -> "ZSpa_gash-
+eating_tra-
+nsformer"
+	"ZSpa_pv_t-
+o_ZSpa_ele-
+ctricity_l-
+ink" -> "ZSpa_elec-
+tricity_bus"
+	"EC_local_-
+to_ZSpa_el-
+ectricity_-
+link" -> "ZSpa_elec-
+tricity_bus"
+	"ZSpa_elec-
+tricity_bus" -> "ZSpa_elec-
+tricity_si-
+nk"
+	"ZSpa_phot-
+ovoltaic_e-
+lectricity-
+_source" -> "ZSpa_pv_b-
+us"
+	"ZSpa_pv_b-
+us" -> "ZSpa_pv_t-
+o_ZSpa_ele-
+ctricity_l-
+ink"
+	"ZSpa_pv_b-
+us" -> "Zspa_pv_t-
+o_EC_local-
+_link"
+	"ZSpa_gash-
+eating_tra-
+nsformer" -> "ZSpa_heat-
+_bus"
+	"ZSpa_heat-
+exchanger_-
+transformer" -> "ZSpa_heat-
+_bus"
+	"ZSpa_heat-
+_bus" -> "ZSpa_heat-
+_sink"
+	"Klaer_gas-
+_bus_short-
+age" -> "Klaer_gas-
+_bus"
+	"Klaer_gas-
+_bus" -> "Klaer_gas-
+heating_tr-
+ansformer"
+	"EC_local_-
+to_Klaer_e-
+lectricity-
+_link" -> "Klaer_ele-
+ctricity_b-
+us"
+	"Klaer_ele-
+ctricity_b-
+us" -> "Klaer_ele-
+ctricity_s-
+ink"
+	"Klaer_hea-
+texchanger-
+_transform-
+er" -> "Klaer_hea-
+t_bus"
+	"Klaer_gas-
+heating_tr-
+ansformer" -> "Klaer_hea-
+t_bus"
+	"Klaer_hea-
+t_bus" -> "Klaer_hea-
+t_sink"
+	"EC_electr-
+icity_bus_-
+shortage" -> "EC_electr-
+icity_bus"
+	"EC_local_-
+to_EC_elec-
+tricity_li-
+nk" -> "EC_electr-
+icity_bus"
+	"EC_batter-
+y_storage" -> "EC_electr-
+icity_bus"
+	"EC_electr-
+icity_bus" -> "EC_electr-
+icity_bus_-
+excess"
+	"EC_electr-
+icity_bus" -> "EC_electr-
+icity_bus_-
+to_EC_loca-
+l_link"
+	"EC_electr-
+icity_bus" -> "EC_batter-
+y_storage"
+	"EC_hp_ele-
+ctricity_b-
+us_shortage" -> "EC_hp_ele-
+ctricity_b-
+us"
+	"EC_hp_ele-
+ctricity_b-
+us" -> "EC_hp_tra-
+nsformer"
+	"EC_hp_tra-
+nsformer" -> "EC_heat_b-
+us"
+	"EC_therma-
+l_storage" -> "EC_heat_b-
+us"
+	"EC_heat_b-
+us" -> "EC_therma-
+l_storage"
+	"EC_heat_b-
+us" -> "ZSpa_heat-
+exchanger_-
+transformer"
+	"EC_heat_b-
+us" -> "Klaer_hea-
+texchanger-
+_transform-
+er"
+	"EC_heat_b-
+us" -> "KuWe_heat-
+exchanger_-
+transformer"
+	"Zspa_pv_t-
+o_EC_local-
+_link" -> "EC_local_-
+electricit-
+y_bus"
+	"KuWe_pv_t-
+o_EC_local-
+_link" -> "EC_local_-
+electricit-
+y_bus"
+	"EC_electr-
+icity_bus_-
+to_EC_loca-
+l_link" -> "EC_local_-
+electricit-
+y_bus"
+	"EC_local_-
+electricit-
+y_bus" -> "EC_local_-
+to_EC_elec-
+tricity_li-
+nk"
+	"EC_local_-
+electricit-
+y_bus" -> "EC_local_-
+to_KuWe_el-
+ectricity_-
+link"
+	"EC_local_-
+electricit-
+y_bus" -> "EC_local_-
+to_ZSpa_el-
+ectricity_-
+link"
+	"EC_local_-
+electricit-
+y_bus" -> "EC_local_-
+to_Klaer_e-
+lectricity-
+_link"
+	"KuWe_heat-
+exchanger_-
+transformer" -> "KuWe_heat-
+_bus"
+	"KuWe_gash-
+eating_tra-
+nsformer" -> "KuWe_heat-
+_bus"
+	"KuWe_heat-
+_bus" -> "KuWe_heat-
+_sink"
+	"KuWe_gas_-
+bus_shorta-
+ge" -> "KuWe_gas_-
+bus"
+	"KuWe_gas_-
+bus" -> "KuWe_gash-
+eating_tra-
+nsformer"
+	"EC_hp_tra-
+nsformer_l-
+ow_temp_wa-
+ter_source" -> "EC_hp_tra-
+nsformer_l-
+ow_temp_bus"
+	"EC_hp_tra-
+nsformer_l-
+ow_temp_bus" -> "EC_hp_tra-
+nsformer"
+}
